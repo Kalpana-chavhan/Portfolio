@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roamio by Kalpana Chavhan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proj-hero{padding:clamp(5.5rem,10vw,8rem) 0 clamp(3rem,5vw,5rem);position:relative;overflow:hidden;background:var(--bg2)}
+.proj-hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.proj-title-main{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;margin-bottom:.75rem}
+.proj-title-main em{color:var(--accent);font-style:italic}
+.proj-subtitle-main{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:1rem}
+.proj-tagline{font-size:clamp(.9rem,1.6vw,1.05rem);color:var(--text2);max-width:520px;line-height:1.8;margin-bottom:2rem}
+.proj-hero-cta{display:flex;flex-wrap:wrap;gap:.85rem}
+.proj-hero-emoji{font-size:clamp(5rem,12vw,9rem);opacity:.9;user-select:none;filter:drop-shadow(0 8px 24px rgba(0,0,0,.1))}
+/* OVERVIEW */
+.two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:start}
+.info-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;box-shadow:var(--shadow)}
+.info-row{display:flex;justify-content:space-between;align-items:flex-start;padding:.7rem 0;border-bottom:1px solid var(--border)}
+.info-row:last-child{border-bottom:none}
+.info-label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.info-val{font-size:.85rem;color:var(--text);font-weight:500;text-align:right;max-width:180px}
+/* TECH TABLE */
+.tech-table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.83rem}
+.tech-table th{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);padding:.6rem .8rem;text-align:left;border-bottom:2px solid var(--border2)}
+.tech-table td{padding:.65rem .8rem;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:top}
+.tech-table td:first-child{color:var(--accent);font-weight:600;white-space:nowrap}
+/* FEATURES */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;margin-top:2rem}
+.feat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;transition:all .25s}
+.feat-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow)}
+.feat-icon{font-size:1.5rem;margin-bottom:.6rem}
+.feat-title{font-weight:700;font-size:.9rem;margin-bottom:.4rem;color:var(--text)}
+.feat-desc{font-size:.8rem;color:var(--text2);line-height:1.65}
+/* API */
+.api-table{width:100%;border-collapse:collapse;font-size:.82rem;margin-top:1rem;overflow:hidden;border-radius:var(--radius);border:1px solid var(--border)}
+.api-table th{background:var(--surface2);padding:.7rem .9rem;text-align:left;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);border-bottom:1px solid var(--border2)}
+.api-table td{padding:.65rem .9rem;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:middle}
+.api-table tr:last-child td{border-bottom:none}
+.method{display:inline-block;padding:.15rem .55rem;border-radius:6px;font-family:'Fira Code',monospace;font-size:.7rem;font-weight:700}
+.m-get{background:rgba(126,200,160,.15);color:#3a9a6a}
+.m-post{background:rgba(139,167,212,.15);color:#4a78c0}
+.m-put{background:rgba(232,200,100,.15);color:#9a7820}
+.m-delete{background:rgba(232,100,100,.15);color:#c04040}
+.endpoint{font-family:'Fira Code',monospace;font-size:.77rem;color:var(--accent)}
+/* SETUP */
+.setup-steps{counter-reset:step;display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem}
+.step{display:grid;grid-template-columns:40px 1fr;gap:1rem;align-items:start}
+.step-num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;flex-shrink:0}
+.step-content{}
+.step-title{font-weight:700;font-size:.92rem;color:var(--text);margin-bottom:.35rem}
+.step-desc{font-size:.82rem;color:var(--text2);line-height:1.65}
+code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2);padding:.15rem .45rem;border-radius:5px;color:var(--accent);border:1px solid var(--border)}
+.code-block{background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;font-family:'Fira Code',monospace;font-size:.78rem;color:var(--text2);line-height:1.8;margin:.6rem 0;overflow-x:auto;white-space:pre}
+/* NAV NEXT/PREV */
+.proj-nav{display:flex;justify-content:space-between;gap:1rem;padding:3rem 0 1rem;border-top:1px solid var(--border)}
+.proj-nav-btn{display:flex;align-items:center;gap:.65rem;padding:.9rem 1.4rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font-size:.85rem;font-weight:600;color:var(--text2);transition:all .25s;max-width:240px}
+.proj-nav-btn:hover{border-color:var(--accent);color:var(--accent);box-shadow:var(--shadow)}
+.proj-nav-btn.next{margin-left:auto;flex-direction:row-reverse}
+.proj-nav-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);display:block;margin-bottom:.1rem}
+@media(max-width:860px){.proj-hero-inner{grid-template-columns:1fr}.proj-hero-emoji{display:none}.two-col{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Kalpana<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#mini-projects">Mini Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="others.html">Others</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="theme-toggle"><span id="theme-icon"></span><span id="theme-label">Dark</span></button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#mini-projects">Mini Projects</a><a href="resume.html">Resume</a><a href="others.html">Others</a><a href="index.html#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="proj-hero">
+  <div class="blob-wrap"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+  <div class="dot-bg"></div>
+  <div class="container">
+    <div class="proj-hero-inner">
+      <div class="reveal">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <a href="index.html#projects">Projects</a> <span>›</span> <span>Roamio</span></div>
+        <div class="proj-subtitle-main"> Full Stack · MERN · Production Grade</div>
+        <h1 class="proj-title-main"><em>Roamio</em></h1>
+        <p class="proj-tagline">A production-ready, full-stack hotel booking platform built with the MERN stack. Features luxury travel aesthetic, full user authentication, hotel search & filtering, room selection, and complete booking management.</p>
+        <div class="proj-hero-cta">
+          <a href="https://roamio-travel.netlify.app/" target="_blank" class="btn btn-outline"> Live Demo</a>
+          <a href="https://github.com/Kalpana-chavhan/Roamio-Home-Away-From-Home" target="_blank" class="btn btn-primary">Github Repo</a>
+          <a href="index.html#projects" class="btn btn-outline"> All Projects</a>
+        </div>
+      </div>
+      <div class="proj-hero-emoji reveal-right"></div>
+    </div>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section>
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal-left">
+        <p class="section-label">Project Overview</p>
+        <h2 class="section-title">What is <em>Roamio?</em></h2>
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:1.1rem">Roamio is a full-stack hotel booking application that simulates a real-world luxury travel platform. It demonstrates production-level patterns like JWT authentication, protected routes, admin roles, MongoDB relational modelling, and a polished mobile-first UI.</p>
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:1.1rem">The database is pre-seeded with 8 world-class hotels across destinations like the Maldives, Santorini, Tokyo, Tuscany, NYC, Bali, Dubai, and Paris, each with 3 room types (Deluxe, Superior Suite, Presidential Suite).</p>
+        <p style="color:var(--text2);line-height:1.85">This project was built to demonstrate full-stack ownership from MongoDB schema design to animated React UI to secure Express APIs.</p>
+      </div>
+      <div class="reveal-right">
+        <div class="info-card">
+          <div class="info-row"><span class="info-label">Type</span><span class="info-val">Full Stack Web App</span></div>
+          <div class="info-row"><span class="info-label">Stack</span><span class="info-val">MERN (MongoDB, Express, React, Node)</span></div>
+          <div class="info-row"><span class="info-label">Auth</span><span class="info-val">JWT + bcrypt (12 salt rounds)</span></div>
+          <div class="info-row"><span class="info-label">DB Models</span><span class="info-val">User, Hotel, Room, Booking</span></div>
+          <div class="info-row"><span class="info-label">Seeded Data</span><span class="info-val">8 Hotels · 24 Rooms · 2 Demo Users</span></div>
+          <div class="info-row"><span class="info-label">Status</span><span class="info-val" style="color:var(--accent4);font-weight:700"> Production Ready</span></div>
+        </div>
+        <div style="margin-top:1.25rem">
+          <div style="font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);margin-bottom:.7rem">Tech Stack</div>
+          <table class="tech-table">
+            <thead><tr><th>Layer</th><th>Technology</th></tr></thead>
+            <tbody>
+              <tr><td>Frontend</td><td>React 18, React Router v6, Axios, date-fns</td></tr>
+              <tr><td>Backend</td><td>Node.js, Express.js, JWT, bcryptjs</td></tr>
+              <tr><td>Database</td><td>MongoDB, Mongoose</td></tr>
+              <tr><td>Styling</td><td>Vanilla CSS with CSS variables</td></tr>
+              <tr><td>State</td><td>React Context API + useReducer</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section style="background:var(--bg2)">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Feature Deep Dive</p>
+      <h2 class="section-title">What's <em>Inside?</em></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Home Page</div><div class="feat-desc">Hero section with search bar, featured hotels showcase, destination cards, and property type filters.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Hotel Listing</div><div class="feat-desc">Filter by city, property type, price range with server-side pagination and smooth UI updates.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Hotel Detail</div><div class="feat-desc">Photo gallery, room selection cards, booking sidebar with real-time price calculation.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Booking Flow</div><div class="feat-desc">Guest details form, price breakdown, booking confirmation screen with unique confirmation codes.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">My Bookings</div><div class="feat-desc">View all bookings with status badges (confirmed/cancelled), cancel option, and booking history.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Profile Page</div><div class="feat-desc">Update personal information, view account stats, and manage preferences.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">JWT Auth</div><div class="feat-desc">Secure token-based authentication with bcrypt password hashing (12 salt rounds) and 30-day expiry.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Admin Routes</div><div class="feat-desc">Protected admin-only endpoints for hotel and room creation, verified server-side on every request.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Fully Responsive</div><div class="feat-desc">Mobile-first design across all breakpoints — every screen, every device, every time.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- API REFERENCE -->
+<section>
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Backend Architecture</p>
+      <h2 class="section-title">API <em>Reference</em></h2>
+    </div>
+    <div class="two-col" style="margin-top:2rem">
+      <div class="reveal-left">
+        <div style="font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:.75rem">Auth Endpoints</div>
+        <table class="api-table" style="margin-bottom:1.5rem">
+          <thead><tr><th>Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+          <tbody>
+            <tr><td><span class="method m-post">POST</span></td><td><span class="endpoint">/api/auth/register</span></td><td>Register new user</td></tr>
+            <tr><td><span class="method m-post">POST</span></td><td><span class="endpoint">/api/auth/login</span></td><td>Login & get JWT</td></tr>
+            <tr><td><span class="method m-get">GET</span></td><td><span class="endpoint">/api/auth/me</span></td><td>Get current user</td></tr>
+          </tbody>
+        </table>
+        <div style="font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:.75rem">Hotel Endpoints</div>
+        <table class="api-table">
+          <thead><tr><th>Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+          <tbody>
+            <tr><td><span class="method m-get">GET</span></td><td><span class="endpoint">/api/hotels</span></td><td>Get all (with filters)</td></tr>
+            <tr><td><span class="method m-get">GET</span></td><td><span class="endpoint">/api/hotels/:id</span></td><td>Get single hotel</td></tr>
+            <tr><td><span class="method m-post">POST</span></td><td><span class="endpoint">/api/hotels</span></td><td>Create (admin only)</td></tr>
+            <tr><td><span class="method m-put">PUT</span></td><td><span class="endpoint">/api/hotels/:id</span></td><td>Update (admin only)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="reveal-right">
+        <div style="font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:.75rem">Booking Endpoints</div>
+        <table class="api-table" style="margin-bottom:1.5rem">
+          <thead><tr><th>Method</th><th>Endpoint</th><th>Description</th></tr></thead>
+          <tbody>
+            <tr><td><span class="method m-get">GET</span></td><td><span class="endpoint">/api/bookings/my</span></td><td>Get my bookings</td></tr>
+            <tr><td><span class="method m-post">POST</span></td><td><span class="endpoint">/api/bookings</span></td><td>Create booking</td></tr>
+            <tr><td><span class="method m-put">PUT</span></td><td><span class="endpoint">/api/bookings/:id/cancel</span></td><td>Cancel booking</td></tr>
+          </tbody>
+        </table>
+        <div style="font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:.75rem">Security Notes</div>
+        <div class="info-card" style="font-size:.82rem;color:var(--text2);line-height:1.7">
+          <div style="margin-bottom:.5rem"> Passwords hashed with bcrypt (12 salt rounds)</div>
+          <div style="margin-bottom:.5rem"> JWT tokens expire after 30 days</div>
+          <div style="margin-bottom:.5rem"> Protected routes require <code>Authorization: Bearer token</code></div>
+          <div> CORS configured for frontend origin only</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SETUP -->
+<section style="background:var(--bg2)">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Get It Running</p>
+      <h2 class="section-title">Quick <em>Setup</em></h2>
+    </div>
+    <div class="setup-steps reveal">
+      <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Clone & Install</div><div class="step-desc"><div class="code-block">git clone https://github.com/Kalpana-chavhan/Roamio-Home-Away-From-Home.git
+cd roamio
+npm run install-all</div></div></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">Configure Environment</div><div class="step-desc">Create <code>backend/.env</code> with:<div class="code-block">PORT=5000
+MONGODB_URI=mongodb://localhost:27017/roamio
+JWT_SECRET=your_super_secret_key_here
+JWT_EXPIRE=30d
+FRONTEND_URL=http://localhost:3000</div></div></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">Seed the Database</div><div class="step-desc"><div class="code-block">npm run seed</div>Creates 8 hotels, 24 rooms, and 2 demo users. Admin: <code>admin@roamio.com / admin123</code></div></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-content"><div class="step-title">Run the App</div><div class="step-desc"><div class="code-block">npm run dev</div>Frontend runs on <code>http://localhost:3000</code> · Backend on <code>http://localhost:5000</code></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NAV -->
+<section>
+  <div class="container">
+    <div class="proj-nav">
+      <a href="index.html#projects" class="proj-nav-btn"><div><span class="proj-nav-label">Back to</span>All Projects</div></a>
+      <a href="project-lifeverse.html" class="proj-nav-btn next"><div><span class="proj-nav-label">Next Project</span>LifeVerse</div> </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Kalpana<span>.</span></div>
+      <ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+      <p class="footer-copy">© 2025 Kalpana Chavhan</p>
+    </div>
+  </div>
+</footer>
+<button id="back-top">↑</button>
+<script src="main.js"></script>
+</body>
+</html>

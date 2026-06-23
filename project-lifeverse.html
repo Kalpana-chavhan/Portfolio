@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifeVerse by Kalpana Chavhan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proj-hero{padding:clamp(5.5rem,10vw,8rem) 0 clamp(3rem,5vw,5rem);position:relative;overflow:hidden;background:var(--bg2)}
+.proj-hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.proj-title-main{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;margin-bottom:.75rem}
+.proj-title-main em{color:var(--accent2);font-style:italic}
+.proj-subtitle-main{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin-bottom:1rem}
+.proj-tagline{font-size:clamp(.9rem,1.6vw,1.05rem);color:var(--text2);max-width:520px;line-height:1.8;margin-bottom:2rem}
+.proj-hero-cta{display:flex;flex-wrap:wrap;gap:.85rem}
+.proj-hero-emoji{font-size:clamp(5rem,12vw,9rem);opacity:.9;user-select:none}
+.two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:start}
+.info-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;box-shadow:var(--shadow)}
+.info-row{display:flex;justify-content:space-between;align-items:flex-start;padding:.7rem 0;border-bottom:1px solid var(--border)}
+.info-row:last-child{border-bottom:none}
+.info-label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.info-val{font-size:.85rem;color:var(--text);font-weight:500;text-align:right;max-width:200px}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.2rem;margin-top:2rem}
+.feat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;transition:all .25s}
+.feat-card:hover{border-color:var(--accent2);transform:translateY(-3px);box-shadow:var(--shadow)}
+.feat-icon{font-size:1.5rem;margin-bottom:.55rem}
+.feat-title{font-weight:700;font-size:.9rem;margin-bottom:.35rem;color:var(--text)}
+.feat-desc{font-size:.79rem;color:var(--text2);line-height:1.65}
+.tech-stack-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;margin-top:2rem}
+.ts-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;text-align:center;transition:all .25s}
+.ts-card:hover{border-color:var(--accent2);transform:scale(1.03)}
+.ts-name{font-family:'Fira Code',monospace;font-weight:700;font-size:.88rem;color:var(--text);margin-bottom:.2rem}
+.ts-role{font-size:.72rem;color:var(--text3)}
+.proj-nav{display:flex;justify-content:space-between;gap:1rem;padding:3rem 0 1rem;border-top:1px solid var(--border)}
+.proj-nav-btn{display:flex;align-items:center;gap:.65rem;padding:.9rem 1.4rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font-size:.85rem;font-weight:600;color:var(--text2);transition:all .25s}
+.proj-nav-btn:hover{border-color:var(--accent2);color:var(--accent2);box-shadow:var(--shadow)}
+.proj-nav-btn.next{margin-left:auto;flex-direction:row-reverse}
+.proj-nav-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);display:block}
+.mini-games{display:grid;grid-template-columns:repeat(5,1fr);gap:.85rem;margin-top:1.5rem}
+.mg{background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);padding:.85rem;text-align:center;font-size:.78rem;color:var(--text2);font-weight:500}
+.mg-icon{font-size:1.4rem;display:block;margin-bottom:.35rem}
+@media(max-width:860px){.proj-hero-inner{grid-template-columns:1fr}.proj-hero-emoji{display:none}.two-col{grid-template-columns:1fr}.mini-games{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Kalpana<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#mini-projects">Mini Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="others.html">Others</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="theme-toggle"><span id="theme-icon"></span><span id="theme-label">Dark</span></button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="resume.html">Resume</a><a href="others.html">Others</a><a href="index.html#contact">Contact</a>
+</div>
+
+<div class="proj-hero">
+  <div class="blob-wrap"><div class="blob blob-1" style="background:var(--accent2)"></div><div class="blob blob-2"></div></div>
+  <div class="dot-bg"></div>
+  <div class="container">
+    <div class="proj-hero-inner">
+      <div class="reveal">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <a href="index.html#projects">Projects</a> <span>›</span> <span>LifeVerse</span></div>
+        <div class="proj-subtitle-main"> Next.js 15 · TypeScript · MongoDB · Socket.io</div>
+        <h1 class="proj-title-main"><em>LifeVerse</em></h1>
+        <p class="proj-tagline">Imagine Pokémon, The Sims, and Habitica had a baby obsessed with productivity. Turn every real-life action into XP, quests, evolving creatures, and a growing 3D city. Life is the game.</p>
+        <div class="proj-hero-cta">
+          <a href="https://github.com/kalpana-chavhan/lifeverse" target="_blank" class="btn btn-primary" style="background:var(--accent2)"> Live Demo</a>
+          <a href="https://github.com/Kalpana-chavhan/LifeVerse" target="_blank" class="btn btn-outline"> GitHub Repo</a>
+          <a href="index.html#projects" class="btn btn-outline"> All Projects</a>
+        </div>
+      </div>
+      <div class="proj-hero-emoji reveal-right"></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal-left">
+        <p class="section-label">Project Overview</p>
+        <h2 class="section-title">What is <em>LifeVerse?</em></h2>
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:1.1rem">LifeVerse is a full-stack gamification platform that turns your actual life into an MMORPG. Every habit you track, every study session you complete, every healthy choice you make. it all feeds back into your game world, evolving your creatures and building your city.</p>
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:1.1rem">Built with Next.js 15 App Router, React 19, TypeScript, and MongoDB. Real-time multiplayer via Socket.io, Framer Motion for animations, Better Auth for security, and Shadcn/UI for component architecture.</p>
+        <p style="color:var(--text2);line-height:1.85">This is my most ambitious project. a Minecraft/retro game aesthetic with Press Start 2P pixel fonts, neon colour schemes, glowing XP bars, coin animations, and a full rarity system from Common to Legendary.</p>
+      </div>
+      <div class="reveal-right">
+        <div class="info-card">
+          <div class="info-row"><span class="info-label">Type</span><span class="info-val">Full Stack Gamification App</span></div>
+          <div class="info-row"><span class="info-label">Frontend</span><span class="info-val">Next.js 15 + React 19 + TypeScript</span></div>
+          <div class="info-row"><span class="info-label">Backend</span><span class="info-val">Next.js API Routes + MongoDB</span></div>
+          <div class="info-row"><span class="info-label">Real-time</span><span class="info-val">Socket.io (multiplayer + chat)</span></div>
+          <div class="info-row"><span class="info-label">Auth</span><span class="info-val">Better Auth</span></div>
+          <div class="info-row"><span class="info-label">Mini Games</span><span class="info-val">5 games with multiplayer</span></div>
+          <div class="info-row"><span class="info-label">Status</span><span class="info-val" style="color:var(--accent4);font-weight:700"> Active Development</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg2)">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Core Features</p>
+      <h2 class="section-title">The <em>Game Systems</em></h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">LifeQuest Engine</div><div class="feat-desc">Turn any habit or task into an RPG quest. Daily & weekly quests with XP rewards, streak tracking, and achievement unlocks.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">HabitMon Creatures</div><div class="feat-desc">5 adorable creatures that evolve based on YOUR habits. Each represents a life category. Feed them by completing quests — neglect them and they get sad.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">FocusCity Builder</div><div class="feat-desc">Build an entire 3D city from scratch. Every building unlocks with real-life achievements. Watch your city grow as YOU grow.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Study Arena</div><div class="feat-desc">Pomodoro timer meets boss battles. Your focus = your attack power. Beat study bosses for massive XP rewards.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">BudgetQuest</div><div class="feat-desc">Finance tracking with progress bars, savings goals, expense category coins. Who knew budgeting could be fun?</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">HealthHero</div><div class="feat-desc">Water intake, sleep monitoring, mood journal, step counter — your health stats displayed like RPG attributes.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">Mind Palace</div><div class="feat-desc">Note-taking with memory strength tracking and spaced repetition. Because your brain deserves power-ups too.</div></div>
+      <div class="feat-card reveal"><div class="feat-icon"></div><div class="feat-title">LifeClans</div><div class="feat-desc">Team up with friends, complete clan quests together, fight mega boss battles, and climb leaderboards.</div></div>
+    </div>
+    <div class="reveal" style="margin-top:2.5rem">
+      <div style="font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:.75rem">5 Mini Games (earn real in-game coins)</div>
+      <div class="mini-games">
+        <div class="mg"><span class="mg-icon"></span>Memory Match</div>
+        <div class="mg"><span class="mg-icon"></span>Math Rush</div>
+        <div class="mg"><span class="mg-icon"></span>Word Scramble</div>
+        <div class="mg"><span class="mg-icon"></span>Pattern Memory</div>
+        <div class="mg"><span class="mg-icon"></span>Reaction Time</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Technology</p>
+      <h2 class="section-title">Tech <em>Stack</em></h2>
+    </div>
+    <div class="tech-stack-grid">
+      <div class="ts-card reveal"><div class="ts-name">Next.js 15</div><div class="ts-role">App Router + Server Actions</div></div>
+      <div class="ts-card reveal"><div class="ts-name">React 19</div><div class="ts-role">UI & Component Architecture</div></div>
+      <div class="ts-card reveal"><div class="ts-name">TypeScript</div><div class="ts-role">Type Safety Throughout</div></div>
+      <div class="ts-card reveal"><div class="ts-name">MongoDB</div><div class="ts-role">Cloud Data Storage</div></div>
+      <div class="ts-card reveal"><div class="ts-name">Tailwind CSS</div><div class="ts-role">Utility-First Styling</div></div>
+      <div class="ts-card reveal"><div class="ts-name">Shadcn/UI</div><div class="ts-role">Customised Components</div></div>
+      <div class="ts-card reveal"><div class="ts-name">Framer Motion</div><div class="ts-role">Animations & Interactions</div></div>
+      <div class="ts-card reveal"><div class="ts-name">Socket.io</div><div class="ts-role">Real-time Multiplayer</div></div>
+      <div class="ts-card reveal"><div class="ts-name">Better Auth</div><div class="ts-role">Secure Authentication</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="proj-nav">
+      <a href="project-roamio.html" class="proj-nav-btn"><div><span class="proj-nav-label">Previous</span>Roamio</div></a>
+      <a href="project-shortly.html" class="proj-nav-btn next"><div><span class="proj-nav-label">Next Project</span>Shortly</div> </a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container"><div class="footer-inner"><div class="footer-logo">Kalpana<span>.</span></div><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#contact">Contact</a></li></ul><p class="footer-copy">© 2025 Kalpana Chavhan</p></div></div></footer>
+<button id="back-top"></button>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume of Kalpana Chavhan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.resume-layout{display:grid;grid-template-columns:300px 1fr;gap:2.5rem;align-items:start;margin-top:2.5rem}
+.sidebar{position:sticky;top:90px}
+.sidebar-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.75rem;box-shadow:var(--shadow);margin-bottom:1.25rem}
+.prof-pic{width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid var(--accent);padding:4px;margin-bottom:1.25rem;background:linear-gradient(135deg,var(--surface2),var(--bg3))}
+.prof-pic img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.prof-pic-placeholder{width:100%;height:100%;border-radius:50%;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:3rem}
+.sidebar-name{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-bottom:.2rem}
+.sidebar-role{font-size:.8rem;color:var(--accent);font-weight:600;margin-bottom:1.25rem}
+.sidebar-info{display:flex;flex-direction:column;gap:.7rem}
+.si{display:flex;align-items:flex-start;gap:.65rem;font-size:.8rem;color:var(--text2)}
+.si-icon{font-size:.9rem;flex-shrink:0;margin-top:.05rem}
+.sidebar-title{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text3);margin:1.25rem 0 .75rem}
+.bar-row{display:flex;align-items:center;gap:.65rem;margin-bottom:.7rem}
+.bar-lbl{font-size:.75rem;color:var(--text2);width:80px;flex-shrink:0;font-weight:500}
+.bar-track{flex:1;height:5px;border-radius:3px;background:var(--surface2);overflow:hidden}
+.bar-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1s ease}
+.bar-pct{font-size:.68rem;color:var(--text3);width:28px;text-align:right;font-family:'Fira Code',monospace}
+/* MAIN */
+.rs{margin-bottom:2.5rem}
+.rs-title{font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:.6rem;margin-bottom:1.25rem}
+.rs-title::after{content:'';flex:1;height:1px;background:var(--border2)}
+.tl-item{padding-left:1.25rem;border-left:2px solid var(--border2);margin-bottom:1.6rem;position:relative}
+.tl-item::before{content:'';position:absolute;left:-5px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.tl-period{font-size:.68rem;color:var(--accent2);font-family:'Fira Code',monospace;font-weight:500;margin-bottom:.2rem}
+.tl-title{font-weight:700;color:var(--text);margin-bottom:.15rem;font-size:.95rem}
+.tl-org{font-size:.8rem;color:var(--text3);font-weight:500}
+.tl-desc{font-size:.82rem;color:var(--text2);margin-top:.35rem;line-height:1.65}
+.tl-desc ul{padding-left:1rem;margin-top:.35rem}
+.tl-desc li{margin-bottom:.25rem}
+.achievement-card{background:linear-gradient(135deg,var(--surface),var(--surface2));border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.25rem;display:flex;align-items:center;gap:1rem;margin-bottom:.85rem;transition:all .25s}
+.achievement-card:hover{border-color:var(--accent);transform:translateX(4px)}
+.ac-icon{font-size:1.6rem;flex-shrink:0}
+.ac-title{font-weight:700;font-size:.9rem;color:var(--text)}
+.ac-desc{font-size:.8rem;color:var(--text2);line-height:1.55}
+.bring-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+.bring-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);padding:1rem}
+.bring-icon{font-size:1.2rem;margin-bottom:.4rem}
+.bring-title{font-weight:700;font-size:.85rem;color:var(--text);margin-bottom:.25rem}
+.bring-desc{font-size:.77rem;color:var(--text2);line-height:1.6}
+.dl-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+@media(max-width:900px){.resume-layout{grid-template-columns:1fr}.sidebar{position:static}}
+@media(max-width:600px){.bring-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Kalpana<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#mini-projects">Mini Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="others.html">Others</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="theme-toggle"><span id="theme-icon"></span><span id="theme-label">Dark</span></button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#mini-projects">Mini Projects</a><a href="resume.html">Resume</a><a href="others.html">Others</a><a href="index.html#contact">Contact</a>
+</div>
+
+<div class="page-header">
+  <div class="blob-wrap"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+  <div class="dot-bg"></div>
+  <div class="container">
+    <div class="page-header-inner reveal">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Resume</span></div>
+      <p class="section-label">My Journey</p>
+      <h1 class="section-title">Resume & <em>Experience</em></h1>
+      <p style="color:var(--text2);max-width:500px">A snapshot of my academic excellence, technical skills, and everything I've built so far.</p>
+    </div>
+  </div>
+</div>
+
+<section style="padding-top:1rem">
+  <div class="container">
+    <div class="resume-layout">
+
+      <aside class="sidebar reveal-left">
+        <div class="sidebar-card">
+          <!-- <div class="prof-pic">
+            <img src="me.jpg" alt="Kalpana Chavhan"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="prof-pic-placeholder" style="display:none"></div>
+          </div> -->
+          <div class="avatar-wrap reveal-right">
+            <div class="prof-pic">
+          <div class="avatar-inner">
+            <img src="me.jpeg" alt="Kalpana Chavhan"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          </div>
+        </div>
+        </div>
+          <div class="sidebar-name">Kalpana Chavhan</div>
+          <div class="sidebar-role">Full Stack Developer · AI/ML Explorer</div>
+          <div class="sidebar-info">
+            <div class="si"><span class="si-icon"></span><a href="mailto:kalpanachavhan347@gmail.com" style="color:var(--accent);word-break:break-all">kalpanachavhan347@gmail.com</a></div>
+            <div class="si"><span class="si-icon"></span><a href="https://github.com/kalpana-chavhan" target="_blank" style="color:var(--accent2)">github.com/kalpana-chavhan</a></div>
+            <div class="si"><span class="si-icon"></span><a href="https://linkedin.com/in/kalpana-chauhan347" target="_blank" style="color:var(--accent3)">linkedin.com/in/kalpana-chauhan347</a></div>
+            <div class="si"><span class="si-icon"></span><span>BCA Graduate</span></div>
+          </div>
+          <!-- <div class="sidebar-title">Skill</div>
+          <div class="bar-row"><div class="bar-lbl">HTML / CSS</div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div><div class="bar-pct">95%</div></div>
+          <div class="bar-row"><div class="bar-lbl">React/Next.js</div><div class="bar-track"><div class="bar-fill" data-w="88"></div></div><div class="bar-pct">88%</div></div>
+          <div class="bar-row"><div class="bar-lbl">Node/Express</div><div class="bar-track"><div class="bar-fill" data-w="84"></div></div><div class="bar-pct">84%</div></div>
+          <div class="bar-row"><div class="bar-lbl">MongoDB</div><div class="bar-track"><div class="bar-fill" data-w="82"></div></div><div class="bar-pct">82%</div></div>
+          <div class="bar-row"><div class="bar-lbl">TypeScript</div><div class="bar-track"><div class="bar-fill" data-w="75"></div></div><div class="bar-pct">75%</div></ div>
+          <div class="bar-row"><div class="bar-lbl">Python / ML</div><div class="bar-track"><div class="bar-fill" data-w="70"></div></div><div class="bar-pct">70%</div></div>
+          <div class="bar-row"><div class="bar-lbl">Git / GitHub</div><div class="bar-track"><div class="bar-fill" data-w="88"></div></div><div class="bar-pct">88%</div></div>
+        </div> -->
+        <div class="dl-row">
+          <a href="mailto:kalpanachavhan347@gmail.com?subject=Resume Request — Portfolio" class="btn btn-primary btn-sm" style="width:100%;justify-content:center"> Request Resume</a>
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main>
+        <!-- EDUCATION -->
+        <div class="rs reveal">
+          <div class="rs-title"> Education</div>
+          <div class="tl-item">
+            <div class="tl-period">2023 – 2026</div>
+            <div class="tl-title">Bachelor of Computer Applications (BCA)</div>
+            <div class="tl-org">Graduated</div>
+            <div class="tl-desc">
+              Focused on full-stack web development, data structures & algorithms, AI/ML, and system design.
+              <ul>
+                <li> <strong>1st Year CGPA: 9.0</strong> Ranked #1 in class across all semesters</li>
+                <li> <strong>2nd Year CGPA: 8.60</strong> Maintained class topper position</li>
+                <li> <strong>3rd Year: CGPA: 8.80</strong> Continued the streak!</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACADEMIC ACHIEVEMENTS -->
+        <div class="rs reveal">
+          <div class="rs-title"> Academic Achievements</div>
+          <div class="achievement-card"><div class="ac-icon"></div><div><div class="ac-title">Class Topper Every Single Semester</div><div class="ac-desc">Consistently ranked 1st in class across all semesters through three years of BCA — a streak built on genuine passion for learning, not just studying.</div></div></div>
+          <div class="achievement-card"><div class="ac-icon"></div><div><div class="ac-title">9.0 CGPA in First Year</div><div class="ac-desc">Achieved 9.0 CGPA in first year while simultaneously starting to build full-stack applications and exploring machine learning.</div></div></div>
+          <div class="achievement-card"><div class="ac-icon"></div><div><div class="ac-title">8.5+ CGPA in Second Year</div><div class="ac-desc">Maintained 8.5+ CGPA in second year while building production-grade projects like Roamio and LifeVerse alongside coursework.</div></div></div>
+          <div class="achievement-card"><div class="ac-icon"></div><div><div class="ac-title">8.5+ in Third Year as Well</div><div class="ac-desc">Actively pursuing final year while developing advanced skills in system design, ML optimization, and open-source contribution.</div></div></div>
+        </div>
+
+        <!-- EXPERIENCE / PROJECTS -->
+        <div class="rs reveal">
+          <div class="rs-title"> Project Experience</div>
+          <div class="tl-item">
+            <div class="tl-period">2024 – 2025</div>
+            <div class="tl-title">Roamio : Full Stack Hotel Booking Platform</div>
+            <div class="tl-org">MERN Stack · Personal Project</div>
+            <div class="tl-desc"><ul><li>Built production-ready booking system with JWT auth, bcrypt password hashing, admin panel</li><li>Designed 4 MongoDB models (User, Hotel, Room, Booking) with full relational structure</li><li>Implemented hotel search with filtering by city, type, price range and pagination</li><li>Seeded 8 world-class hotels + 24 rooms + demo users with confirmation code system</li></ul></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">2024 – 2025</div>
+            <div class="tl-title">LifeVerse — Life Gamification App</div>
+            <div class="tl-org">Next.js 15 · TypeScript · MongoDB · Socket.io</div>
+            <div class="tl-desc"><ul><li>Built MMORPG-inspired productivity platform with real-time multiplayer via Socket.io</li><li>Implemented HabitMon creature evolution, FocusCity builder, Study Arena boss battles</li><li>5 integrated mini-games with multiplayer and in-game coin economy</li><li>Used Framer Motion for complex animations, Better Auth for secure authentication</li></ul></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">2024</div>
+            <div class="tl-title">Shortly — URL Shortener with Analytics</div>
+            <div class="tl-org">MERN Stack · Personal Project</div>
+            <div class="tl-desc"><ul><li>Built scalable URL management system with unique short code generation</li><li>Implemented click tracking, redirect logic, and analytics dashboard</li><li>Server-side validations, CORS handling, and clean REST API design</li></ul></div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-period">2024</div>
+            <div class="tl-title">Diabetes Prediction App</div>
+            <div class="tl-org">Python · scikit-learn · Flask</div>
+            <div class="tl-desc"><ul><li>Trained ML model on Pima Indians Diabetes Dataset for early detection</li><li>Feature engineering on 8 health parameters — achieved 78%+ model accuracy</li><li>Deployed as web app with Flask backend and custom HTML/CSS frontend</li></ul></div>
+          </div>
+        </div>
+
+        <!-- CURRENTLY LEARNING -->
+        <div class="rs reveal">
+          <div class="rs-title"> Currently Learning</div>
+          <div class="tl-item"><div class="tl-period">Active</div><div class="tl-title">System Design</div><div class="tl-desc">Scalable architecture patterns, load balancing, caching strategies, microservices vs monolith, API design.</div></div>
+          <div class="tl-item"><div class="tl-period">Active</div><div class="tl-title">Advanced DSA</div><div class="tl-desc">Dynamic programming, graph algorithms, competitive problem solving, LeetCode patterns.</div></div>
+          <div class="tl-item"><div class="tl-period">Active</div><div class="tl-title">ML Optimization & Deployment</div><div class="tl-desc">Model tuning, hyperparameter optimization, feature engineering, and production ML pipelines.</div></div>
+        </div>
+
+        <!-- WHAT I BRING -->
+        <div class="rs reveal">
+          <div class="rs-title"> What I Bring</div>
+          <div class="bring-grid">
+            <div class="bring-card"><div class="bring-icon"></div><div class="bring-title">Full-Stack Ownership</div><div class="bring-desc">End-to-end feature ownership from database schema to pixel-perfect UI.</div></div>
+            <div class="bring-card"><div class="bring-icon"></div><div class="bring-title">Problem Solving</div><div class="bring-desc">Systematic debugging, optimization, and edge case handling.</div></div>
+            <div class="bring-card"><div class="bring-icon"></div><div class="bring-title">Rapid Learning</div><div class="bring-desc">Picked up Next.js 15, TypeScript & Socket.io while building LifeVerse.</div></div>
+            <div class="bring-card"><div class="bring-icon"></div><div class="bring-title">Design Sensibility</div><div class="bring-desc">Animations, micro-interactions, responsive layouts, accessibility.</div></div>
+            <div class="bring-card"><div class="bring-icon"></div><div class="bring-title">Open Source Spirit</div><div class="bring-desc">Clear docs, clean readable code, active GitHub contributor.</div></div>
+            <div class="bring-card"><div class="bring-icon"></div><div class="bring-title">Academic Excellence</div><div class="bring-desc">9.0 CGPA Yr1, 8.5+ Yr2 — class topper every semester.</div></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Kalpana<span>.</span></div>
+      <ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="others.html">Others</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+      <p class="footer-copy">© 2025 Kalpana Chavhan</p>
+    </div>
+  </div>
+</footer>
+<button id="back-top">↑</button>
+<script src="main.js"></script>
+<script>
+  // Animate skill bars on scroll
+  const bars = document.querySelectorAll('.bar-fill');
+  bars.forEach(b => b.style.width = '0');
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const w = e.target.getAttribute('data-w');
+        setTimeout(() => e.target.style.width = w + '%', 200);
+      }
+    });
+  }, { threshold: 0.3 });
+  bars.forEach(b => obs.observe(b));
+</script>
+</body>
+</html>

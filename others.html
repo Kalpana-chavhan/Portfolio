@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Others : Kalpana Chavhan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* HOBBIES */
+.hobby-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;margin-top:2.25rem}
+.hobby-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:all .3s}
+.hobby-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--border2)}
+.hobby-accent{height:5px}
+.hobby-body{padding:1.5rem}
+.hobby-icon{font-size:2.6rem;margin-bottom:.85rem;display:block}
+.hobby-title{font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:.5rem}
+.hobby-desc{font-size:.84rem;color:var(--text2);line-height:1.75}
+.hobby-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.85rem}
+.hobby-detail{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border)}
+.hobby-detail-item{display:flex;align-items:flex-start;gap:.6rem;font-size:.8rem;color:var(--text2);margin-bottom:.45rem;line-height:1.5}
+.hobby-detail-item::before{content:'›';color:var(--accent);font-weight:700;flex-shrink:0;margin-top:.05rem}
+/* ACHIEVEMENTS */
+#achievements{background:var(--bg2)}
+.journey-wrap{margin-top:2.25rem;position:relative}
+.journey-line{position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--accent),var(--accent2),var(--accent3));transform:translateX(-50%);border-radius:2px}
+.journey-items{display:flex;flex-direction:column;gap:2.5rem;position:relative;z-index:1}
+.ji{display:grid;grid-template-columns:1fr 60px 1fr;gap:0;align-items:center}
+.ji-left,.ji-right{padding:0 2rem}
+.ji-left{text-align:right}
+.ji-right{text-align:left}
+.ji.right .ji-left{opacity:0}
+.ji.left .ji-right{opacity:0}
+.ji-node{width:44px;height:44px;border-radius:50%;background:var(--accent);border:3px solid var(--surface);display:flex;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:var(--shadow);justify-self:center;flex-shrink:0}
+.ji-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.25rem 1.4rem;box-shadow:var(--shadow);transition:all .3s}
+.ji-card:hover{transform:scale(1.02);border-color:var(--accent)}
+.ji-year{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem;font-family:'Fira Code',monospace}
+.ji-title{font-weight:700;font-size:.95rem;color:var(--text);margin-bottom:.3rem}
+.ji-desc{font-size:.8rem;color:var(--text2);line-height:1.65}
+.ji-badge{display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .7rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-radius:50px;font-size:.68rem;font-weight:700;margin-top:.5rem}
+/* CGPA VISUAL */
+.cgpa-strip{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;box-shadow:var(--shadow);margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;text-align:center}
+.cgpa-item{padding:1.25rem;border-radius:var(--radius);background:var(--surface2);position:relative;overflow:hidden}
+.cgpa-item::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.cgpa-num{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--accent);font-weight:700;line-height:1}
+.cgpa-yr{font-size:.78rem;font-weight:700;color:var(--text2);margin:.3rem 0 .1rem}
+.cgpa-note{font-size:.72rem;color:var(--text3)}
+/* QUOTE */
+.quote-wrap{background:linear-gradient(135deg,var(--surface),var(--surface2));border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;margin-top:2.5rem;text-align:center;position:relative;overflow:hidden}
+.quote-wrap::before{content:'"';position:absolute;top:-20px;left:20px;font-family:'Playfair Display',serif;font-size:10rem;color:var(--accent);opacity:.08;line-height:1}
+.quote-text{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2vw,1.5rem);font-style:italic;color:var(--text);margin-bottom:1rem;position:relative;z-index:1}
+.quote-author{font-size:.8rem;color:var(--text3);font-weight:600}
+/* FUN FACTS */
+#fun-facts{background:var(--bg)}
+.facts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem;margin-top:2rem}
+.fact-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;text-align:center;transition:all .25s}
+.fact-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
+.fact-emoji{font-size:2rem;display:block;margin-bottom:.5rem}
+.fact-text{font-size:.83rem;color:var(--text2);line-height:1.65}
+.fact-highlight{font-weight:700;color:var(--text)}
+/* RESPONSIVE */
+@media(max-width:768px){
+  .journey-line{left:24px}
+  .ji{grid-template-columns:48px 1fr}
+  .ji-left{display:none}
+  .ji.right .ji-left,.ji.left .ji-right{opacity:1}
+  .ji-node{justify-self:start}
+  .ji-right{text-align:left;grid-column:2}
+  .cgpa-strip{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow"></div>
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Kalpana<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#mini-projects">Mini Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="others.html">Others</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="theme-toggle"><span id="theme-icon"></span><span id="theme-label">Dark</span></button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#mini-projects">Mini Projects</a><a href="resume.html">Resume</a><a href="others.html">Others</a><a href="index.html#contact">Contact</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="blob-wrap"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+  <div class="dot-bg"></div>
+  <div class="container">
+    <div class="page-header-inner reveal">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Others</span></div>
+      <p class="section-label">Beyond the Code</p>
+      <h1 class="section-title">The human behind<br><em>the keyboard</em></h1>
+      <p style="color:var(--text2);max-width:500px">There's a whole world outside the IDE. So, here's a peek at what makes me, me.</p>
+    </div>
+  </div>
+</div>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">What I Love Doing</p>
+      <h2 class="section-title">My <em>Hobbies</em></h2>
+      <p class="section-sub">When the laptop closes, these are the things that light me up.</p>
+    </div>
+    <div class="hobby-grid">
+
+      <!-- SKETCHING -->
+      <div class="hobby-card reveal">
+        <div class="hobby-accent" style="background:linear-gradient(90deg,#e8927c,#c47fa0)"></div>
+        <div class="hobby-body">
+          <span class="hobby-icon"></span>
+          <h3 class="hobby-title">Sketching</h3>
+          <p class="hobby-desc">Art is where I go when words and code can't quite capture what I'm feeling. Sketching helps me visualize ideas, practice spatial thinking, and honestly it's my purest form of creative expression.</p>
+          <div class="hobby-tags">
+            <span class="tag">Pencil Art</span><span class="tag">Character Design</span><span class="tag">UI Wireframing</span>
+          </div>
+          <div class="hobby-detail">
+            <div class="hobby-detail-item">Sketching feeds directly into my UI/UX instincts. I wireframe on paper before I code</div>
+            <div class="hobby-detail-item">Love drawing character concepts and surreal scenes that blur reality</div>
+            <div class="hobby-detail-item">My sketchbook doubles as my problem-solving scratchpad</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MUSIC -->
+      <div class="hobby-card reveal">
+        <div class="hobby-accent" style="background:linear-gradient(90deg,#8ba7d4,#7ec8a0)"></div>
+        <div class="hobby-body">
+          <span class="hobby-icon"></span>
+          <h3 class="hobby-title">Exploring Music</h3>
+          <p class="hobby-desc">I'm an obsessive music explorer means that I don't just listen to songs, I dive deep into genres, subcultures, and obscure artists most people have never heard of. There's something new to discover every single day.</p>
+          <div class="hobby-tags">
+            <span class="tag">Indie Folk</span><span class="tag">DHH</span><span class="tag">Dark Ambient</span><span class="tag">k-Pop</span><span class="tag">Experimental</span>
+          </div>
+          <div class="hobby-detail">
+            <div class="hobby-detail-item">Deep-diving into niche subgenres : from gazals to hyperpop to phonk</div>
+            <div class="hobby-detail-item">Always hunting for underrated artists before they blow up</div>
+            <div class="hobby-detail-item">different genres for different tasks</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HORROR / PARANORMAL -->
+      <div class="hobby-card reveal">
+        <div class="hobby-accent" style="background:linear-gradient(90deg,#6b5b9e,#3d3060)"></div>
+        <div class="hobby-body">
+          <span class="hobby-icon"></span>
+          <h3 class="hobby-title">Psychological Horror</h3>
+          <p class="hobby-desc">My absolute favourite genre and the deeper the psychology, the better. I'm fascinated by the paranormal not as superstition, but as a window into the human mind, fear, and the unknown. The line between reality and delusion is where the best stories live.</p>
+          <div class="hobby-tags">
+            <span class="tag" style="background:rgba(107,91,158,.15);color:#8a7bc0">Psych Horror</span>
+            <span class="tag" style="background:rgba(107,91,158,.15);color:#8a7bc0">Paranormal</span>
+            <span class="tag" style="background:rgba(107,91,158,.15);color:#8a7bc0">True Crime</span>
+            <span class="tag" style="background:rgba(107,91,158,.15);color:#8a7bc0">found footage horror</span>
+          </div>
+          <div class="hobby-detail">
+            <div class="hobby-detail-item"><strong>Favourite subgenre:</strong> Psychological horror:  unreliable narrators, gaslighting reality</div>
+            <div class="hobby-detail-item">Love films like <em>Incantation, The medium, Heriditory, tumbbad</em></div>
+            <div class="hobby-detail-item">Fascinated by real paranormal investigations and unexplained phenomena</div>
+            <div class="hobby-detail-item">Will happily talk about Backrooms lore, the conjuring, fake superstitious beliefs</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- READING / LEARNING -->
+      <div class="hobby-card reveal">
+        <div class="hobby-accent" style="background:linear-gradient(90deg,#7ec8a0,#8ba7d4)"></div>
+        <div class="hobby-body">
+          <span class="hobby-icon"></span>
+          <h3 class="hobby-title">Exploring & Learning</h3>
+          <p class="hobby-desc">Curiosity is my superpower. I'm constantly exploring new frameworks, research papers, design trends, tech documentaries, and random Wikipedia rabbit holes at midnight. Learning something new every day isn't a goal, it's a compulsion.</p>
+          <div class="hobby-tags">
+            <span class="tag">Open Source</span><span class="tag">Tech Blogs</span><span class="tag">Research Papers</span><span class="tag">Documentaries</span>
+          </div>
+          <div class="hobby-detail">
+            <div class="hobby-detail-item">Contributing to open source projects and learning from real codebases</div>
+            <div class="hobby-detail-item">Reading tech blogs, following AI/ML research, absorbing system design knowledge</div>
+            <div class="hobby-detail-item">Watching tech documentaries and following indie developer journeys</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS / JOURNEY -->
+<section id="achievements">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">The Journey So Far</p>
+      <h2 class="section-title">College <em>Achievements</em></h2>
+      <p class="section-sub">Three years of BCA : Academically strong, technically driven, and always hungry for more.</p>
+    </div>
+
+    <!-- CGPA VISUAL -->
+    <!-- <div class="cgpa-strip reveal">
+      <div class="cgpa-item">
+        <div class="cgpa-num">9.0</div>
+        <div class="cgpa-yr">First Year CGPA</div>
+        <div class="cgpa-note">🥇 Ranked #1 in class</div>
+      </div>
+      <div class="cgpa-item">
+        <div class="cgpa-num">8.5+</div>
+        <div class="cgpa-yr">Second Year CGPA</div>
+        <div class="cgpa-note">🥇 Still class topper</div>
+      </div>
+      <div class="cgpa-item">
+        <div class="cgpa-num">🔥</div>
+        <div class="cgpa-yr">Third Year — Ongoing</div>
+        <div class="cgpa-note">💪 Streak continues</div>
+      </div>
+    </div> -->
+
+    <!-- TIMELINE -->
+    <div class="journey-wrap" style="margin-top:3rem">
+      <div class="journey-line"></div>
+      <div class="journey-items">
+
+        <div class="ji right reveal">
+          <div class="ji-left"></div>
+          <div class="ji-node"></div>
+          <div class="ji-right">
+            <div class="ji-card">
+              <div class="ji-year">2023 — Year 1, Semester 1 & 2</div>
+              <div class="ji-title">First Year — 9.0 CGPA · Class Topper</div>
+              <div class="ji-desc">Hit the ground running in BCA — dived deep into programming fundamentals, web technologies, and databases while building my first real projects in HTML, CSS, and JavaScript.</div>
+              <div class="ji-badge"> 1st in Class</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ji left reveal">
+          <div class="ji-left">
+            <div class="ji-card">
+              <div class="ji-year">2024 — Year 2, Semester 3 & 4</div>
+              <div class="ji-title">Second Year — 8.5+ CGPA · Still #1</div>
+              <div class="ji-desc">Leveled up massively — built Roamio (full MERN stack), Shortly (URL shortener), and the Diabetes Prediction app. Explored Next.js, TypeScript, and started seriously learning ML while maintaining academic excellence.</div>
+              <div class="ji-badge"> 1st in Class</div>
+            </div>
+          </div>
+          <div class="ji-node"></div>
+          <div class="ji-right"></div>
+        </div>
+
+        <div class="ji right reveal">
+          <div class="ji-left"></div>
+          <div class="ji-node"></div>
+          <div class="ji-right">
+            <div class="ji-card">
+              <div class="ji-year">2025 — 2026</div>
+              <div class="ji-title">Third Year — The Streak Goes On</div>
+              <div class="ji-desc">Building LifeVerse (most ambitious project yet), deepening system design knowledge, advancing ML skills, and actively contributing to open source. The hunger to learn and build has never been stronger.</div>
+              <div class="ji-badge">maintained the streak</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="ji left reveal">
+          <div class="ji-left">
+            <div class="ji-card">
+              <div class="ji-year">Throughout All 3 Years</div>
+              <div class="ji-title">First in Every Single Semester</div>
+              <div class="ji-desc">Not just once — every semester, consistently. Six semesters of being #1 in class. Built while simultaneously working on production-grade projects, learning new technologies, and exploring new fields. That's the real achievement.</div>
+              <div class="ji-badge"> 6 Semesters · 6 Times #1</div>
+            </div>
+          </div>
+          <div class="ji-node"></div>
+          <div class="ji-right"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- QUOTE -->
+    <div class="quote-wrap reveal">
+      <p class="quote-text">"I never study to be first. I study because I'm genuinely obsessed with understanding things. The rank is just a side effect of the curiosity."</p>
+      <div class="quote-author">— Kalpana Chavhan</div>
+    </div>
+  </div>
+</section>
+
+<!-- FUN FACTS -->
+<section id="fun-facts">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Random Things About Me</p>
+      <h2 class="section-title">Fun <em>Facts</em></h2>
+    </div>
+    <div class="facts-grid">
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text"><span class="fact-highlight">Best code</span> always gets written at midnight. Something about the quiet.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">My debugging sessions are measured in <span class="fact-highlight">cups of tea</span>, not hours.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">I built a <span class="fact-highlight">whole RPG life system</span> (LifeVerse) because spreadsheets were too boring.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">I research <span class="fact-highlight">paranormal cases</span> for fun. My search history is... interesting.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">I've discovered <span class="fact-highlight">500+ artists</span> across genres most people have never heard of.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">I wireframe <span class="fact-highlight">on paper first</span>, always. Pen beats Figma at 2am.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">My favourite bug fix was a <span class="fact-highlight">missing semicolon</span> I spent 4 hours hunting.</div></div>
+      <div class="fact-card reveal"><span class="fact-emoji"></span><div class="fact-text">Aesthetic matters. I once spent <span class="fact-highlight">2 hours choosing a colour palette</span> for a button.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Kalpana<span>.</span></div>
+      <ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="resume.html">Resume</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+      <p class="footer-copy">© 2025 Kalpana Chavhan</p>
+    </div>
+  </div>
+</footer>
+<button id="back-top" aria-label="Back to top">↑</button>
+<script src="main.js"></script>
+</body>
+</html>

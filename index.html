@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kalpana Chavhan : Full Stack MERN & Next.js Developer, BCA Student, ML Explorer">
+<title>Kalpana Chavhan's Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow"></div>
+
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Kalpana Sahdev Chavhan <span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#mini-projects">Mini Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="others.html">Others</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="theme-toggle"><span id="theme-icon"><i class="fa-solid fa-moon"></i></span><span id="theme-label">Dark</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-nav" id="mob-nav">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#mini-projects">Mini Projects</a>
+  <a href="resume.html">Resume</a>
+  <a href="others.html">Others</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section id="hero">
+  <div class="blob-wrap"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+  <div class="dot-bg"></div>
+  <div class="container">
+    <div class="hero-wrap">
+      <div class="hero-text reveal">
+        <div class="hero-greeting">Hey there, I'm</div>
+        <h1 class="hero-name">Kalpana<br><em>Chavhan</em></h1>
+        <p class="hero-tagline">Full Stack MERN & Next.js Developer crafting seamless digital experiences, from intelligent UIs to scalable backends. 
+          I am a BCA graduate, Full Stack Developer, AI/ML explorer and DSA enthusiast.</p>
+        <p class="hero-tagline"></p><div class="hero-badges">
+          <span class="badge b-peach"> MERN Stack</span>
+          <span class="badge b-pink"> Next.js</span>
+          <span class="badge b-mint">Typescript</span> 
+          <span class="badge b-sky"> AI/ML</span>
+          <span class="badge b-peach"> DSA</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects </a>
+          <a href="#contact" class="btn btn-outline">Let's Connect </a>
+          <a href="https://github.com/kalpana-chavhan" target="_blank" class="btn btn-outline">GitHub </a>
+        </div>
+      </div>
+
+      <div class="avatar-wrap reveal-right">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <img src="me.jpeg" alt="Kalpana Chavhan"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          </div>
+        </div>
+        <div class="avatar-badge"> BCA · Full Stack Dev</div>
+      </div>
+    </div>
+  </div>
+  <!-- <div class="scroll-hint">Scroll</div> -->
+</section>
+
+<!-- ═══════════ ABOUT ═══════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <p class="section-label">Who i am </p>
+        <h2 class="section-title">persistent developer<br><em>curious learner</em></h2>
+        <div class="about-body">
+          <p>I'm a BCA graduate who found her calling at the intersection of design and engineering. I love building things that work beautifully such as full-stack apps that are clean on the outside and solid on the inside.</p>
+          <p>Currently deep-diving into <strong>system design</strong>, <strong>advanced DSA</strong>, and <strong>machine learning optimization</strong>. I believe the best developers never stop being students and my academic record backs that up lol.</p>
+          <p>When I'm not coding, I'm probably exploring open-source, sketching, discovering obscure music artists, or falling down a psychological horror rabbit hole at midnight hehe.</p>
+        </div>
+        <!-- <div class="stat-row">
+          <div class="stat-box"><div class="stat-num">good</div><div class="stat-lbl">Projects</div></div>
+          <div class="stat-box"><div class="stat-num">9.0</div><div class="stat-lbl">CGPA Yr 1</div></div>
+          <div class="stat-box"><div class="stat-num">8.5+</div><div class="stat-lbl">CGPA Yr 2</div></div>
+          <div class="stat-box"><div class="stat-num">#1</div><div class="stat-lbl">Every Sem</div></div>
+        </div> -->
+      </div>
+      <div class="reveal-right">
+        <div class="skills-card">
+          <div class="skill-cat">
+            <div class="skill-cat-lbl"> Frontend</div>
+            <div class="tags"><span class="tag">React 18</span><span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JS</span><span class="tag">Tailwind</span><span class="tag">Framer Motion</span></div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-lbl"> Backend & DB</div>
+            <div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span><span class="tag">JWT Auth</span><span class="tag">MySQL</span><span class="tag">Socket.io</span></div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-lbl"> Tools</div>
+            <div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Shadcn/UI</span><span class="tag">figma</span></div>
+          </div>
+          <div class="skill-cat">
+            <div class="skill-cat-lbl">other</div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">AI</span><span class="tag">ML</span><span class="tag">DSA</span><span class="tag">Java</span><span class="tag">C / C++</span></div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PROJECTS ═══════════ -->
+<section id="projects">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Here's the  <em>Projects</em></h2>
+      <p class="section-sub"> A full-stack application : click any project to explore full details, tech deep-dive, and live demos.</p>
+    </div>
+    <div class="proj-grid">
+
+      <div class="proj-card featured reveal">
+        <div class="proj-header">
+          <!-- <span class="proj-emoji"><i class="fa-regular fa-house fa-fade" style="color: rgb(7, 50, 84);"></i></span> -->
+          <div class="proj-num">01</div>
+          <h3 class="proj-title">Roamio</h3>
+          <div class="proj-sub">Full Stack Hotel Booking App</div>
+        </div>
+        <p class="proj-desc">Production-ready hotel booking platform with luxury travel aesthetic, JWT auth, hotel search & filtering, room selection, and full booking management. 8 world-class hotels seeded.</p>
+        <div class="proj-tech tags" style="padding:0 1.4rem .9rem">
+          <span class="tag">React 18</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">JWT</span>
+        </div>
+        <div class="proj-links">
+          <a href="project-roamio.html" class="pl pl-primary">View Details </a>
+          <a href="https://github.com/Kalpana-chavhan/Roamio-Home-Away-From-Home" target="_blank" class="pl pl-sec">GitHub </a>
+        </div>
+      </div>
+
+      <div class="proj-card featured reveal">
+        <div class="proj-header">
+          <div class="proj-num">02</div>
+          <h3 class="proj-title">LifeVerse</h3>
+          <div class="proj-sub">Gamify Your Entire Reality</div>
+        </div>
+        <p class="proj-desc">Turn real life into an RPG — HabitMon creatures, FocusCity builder, Study Arena boss battles, BudgetQuest, HealthHero, and real-time LifeClans multiplayer. Life as an MMORPG.</p>
+        <div class="proj-tech tags" style="padding:0 1.4rem .9rem">
+          <span class="tag">Next.js 15</span><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">Socket.io</span><span class="tag">Framer Motion</span>
+        </div>
+        <div class="proj-links">
+          <a href="project-lifeverse.html" class="pl pl-primary">View Details </a>
+          <a href="https://github.com/Kalpana-chavhan/LifeVerse" target="_blank" class="pl pl-sec">GitHub </a>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <!-- <span class="proj-emoji"></span> -->
+          <div class="proj-num">03</div>
+          <h3 class="proj-title">Shortly</h3>
+          <div class="proj-sub">URL Shortener with Analytics</div>
+        </div>
+        <p class="proj-desc">Scalable production-grade URL shortener with click tracking, link management, server-side validation, and a clean responsive UI — full MERN stack implementation.</p>
+        <div class="proj-tech tags" style="padding:0 1.4rem .9rem">
+          <span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Axios</span>
+        </div>
+        <div class="proj-links">
+          <a href="project-shortly.html" class="pl pl-primary">View Details </a>
+          <a href="https://github.com/kalpana-chavhan/url-shortener" target="_blank" class="pl pl-sec">GitHub </a>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <!-- <span class="proj-emoji"></span> -->
+          <div class="proj-num">04</div>
+          <h3 class="proj-title">Diabetes Predictor</h3>
+          <div class="proj-sub">ML-Powered Health App</div>
+        </div>
+        <p class="proj-desc">ML web app predicting diabetes likelihood from health parameters like glucose, BMI, age, blood pressure. Trained on Pima Indians Diabetes Dataset for early detection.</p>
+        <div class="proj-tech tags" style="padding:0 1.4rem .9rem">
+          <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Flask</span><span class="tag">Pandas</span><span class="tag">NumPy</span>
+        </div>
+        <div class="proj-links">
+          <a href="project-diabetes.html" class="pl pl-primary">View Details →</a>
+          <a href="https://github.com/kalpana-chavhan" target="_blank" class="pl pl-sec">GitHub </a>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-header">
+          <!-- <span class="proj-emoji"></span> --> 
+          <div class="proj-num">05</div>
+          <h3 class="proj-title">This Portfolio</h3>
+          <div class="proj-sub">Personal Developer Portfolio</div>
+        </div>
+        <p class="proj-desc">The very site you're on is a handcrafted multi-page portfolio with a modern design, dark/light theme, smooth animations, project deep-dive pages.</p>
+        <div class="proj-tech tags" style="padding:0 1.4rem .9rem">
+          <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Vanilla JS</span><span class="tag">Formspree</span><span class="tag">Responsive</span>
+        </div>
+        <div class="proj-links">
+          <a href="#hero" class="pl pl-primary">You're here! </a>
+          <a href="https://github.com/kalpana-chavhan" target="_blank" class="pl pl-sec">GitHub </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="mini-projects">
+  <div class="container">
+    <div class="reveal">
+      <!-- <p class="section-label">Explorations & Fun</p> -->
+      <h2 class="section-title">Mini <em>Projects</em></h2>
+      <p class="section-sub">Smaller builds where I explore ideas, practice fundamentals, and have fun with frontend creativity.</p>
+    </div>
+    <div class="mini-grid">
+      <div class="mini-card reveal"><div class="mini-name">Connect Four</div><div class="mini-desc">Two-player + CPU mode, undo moves, score tracking, confetti win celebration, keyboard shortcuts 1–7.</div><div class="mini-links"><a href="https://kalpana-chavhan.github.io/connect-four" target="_blank" class="ml"> Live</a><a href="https://github.com/Kalpana-chavhan/ConnectFour" target="_blank" class="ml">GitHub</a></div></div>
+      <div class="mini-card reveal"><div class="mini-name">Tic Tac Toe</div><div class="mini-desc">Polished X & O with animated transitions, pastel gradient theme, win/draw detection, instant restart.</div><div class="mini-links"><a href="https://kalpana-chavhan.github.io/tic-tac-toe" target="_blank" class="ml"> Live</a><a href="https://github.com/Kalpana-chavhan/TicTacToe-Game" target="_blank" class="ml">GitHub</a></div></div>
+      <div class="mini-card reveal"><div class="mini-name">Simon Says</div><div class="mini-desc">Classic memory game with level-based progression, smooth animations, pastel aesthetic. Beat your high score!</div><div class="mini-links"><a href="https://kalpana-chavhan.github.io/SimonSays-Game/" target="_blank" class="ml"> Live</a><a href="https://github.com/Kalpana-chavhan/SimonSays-Game" target="_blank" class="ml">GitHub</a></div></div>
+      <div class="mini-card reveal"><div class="mini-name">Calculator</div><div class="mini-desc">Fully functional responsive calculator with arithmetic ops, Clear/Delete, error handling. Pure vanilla JS.</div><div class="mini-links"><a href="https://kalpana-chavhan.github.io/calculator" target="_blank" class="ml"> Live</a><a href="https://github.com/Kalpana-chavhan/Calculator" target="_blank" class="ml">GitHub</a></div></div>
+      <div class="mini-card reveal"><div class="mini-name">Netflix Clone</div><div class="mini-desc">Responsive Netflix India landing page like hero, features, CSS-only FAQ accordion, footer. Pure HTML + CSS.</div><div class="mini-links"><a href="https://github.com/kalpana-chavhan/netflix-clone" target="_blank" class="ml"> Demo</a><a href="https://github.com/Kalpana-chavhan/netflix-clone" target="_blank" class="ml">GitHub</a></div></div>
+      <div class="mini-card reveal"><div class="mini-name">Spotify UI Clone</div><div class="mini-desc">Pixel-perfect Spotify interface clone such as exploring layout replication and responsive design with HTML & CSS only.</div><div class="mini-links"><a href="https://github.com/Kalpana-chavhan/Spotify-Clone" target="_blank" class="ml"> Demo</a><a href="https://github.com/Kalpana-chavhan/Spotify-Clone" target="_blank" class="ml">GitHub</a></div></div>
+      <div class="mini-card reveal"><div class="mini-name">To-Do App</div><div class="mini-desc">Minimal task manager such as  add & delete tasks, instant feedback, clean DOM manipulation. Great intro to JS state.</div><div class="mini-links"><a href="https://github.com/kalpana-chavhan" target="_blank" class="ml"> Demo</a><a href="https://github.com/Kalpana-chavhan/todo-app" target="_blank" class="ml">GitHub</a></div></div>
+      <!-- <div class="mini-card reveal"><div class="mini-name">Multi-Game Platform</div><div class="mini-desc">React platform housing Simon Says, Tic Tac Toe, Sudoku, 2048 and a Typing Speed Game built while learning DSA.</div><div class="mini-links"><a href="https://github.com/kalpana-chavhan" target="_blank" class="ml"> Demo</a><a href="https://github.com/kalpana-chavhan" target="_blank" class="ml">GitHub</a></div></div> -->
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Let's work <em>together</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:2rem">I'm always open to exciting opportunities, collaborations, freelance projects, or just a friendly tech chat. Drop me a message!</p>
+        <a href="mailto:kalpanachavhan347@gmail.com" class="contact-item"><div><div class="ci-lbl">Email</div><div class="ci-val">kalpanachavhan347@gmail.com</div></div></a>
+        <a href="https://www.linkedin.com/in/kalpana-chauhan347" target="_blank" class="contact-item"><div><div class="ci-lbl">LinkedIn</div><div class="ci-val">kalpana-chauhan347</div></div></a>
+        <a href="https://github.com/kalpana-chavhan" target="_blank" class="contact-item"><div><div class="ci-lbl">GitHub</div><div class="ci-val">kalpana-chavhan</div></div></a>
+        <a href="https://discordapp.com/users/1398366326833156198" target="_blank" class="contact-item"><div><div class="ci-lbl">Discord</div><div class="ci-val">1398366326833156198</div></div></a>
+        <a href="https://instagram.com/daaldhokali" target="_blank" class="contact-item"><div><div class="ci-lbl">Instagram</div><div class="ci-val">@daaldhokali</div></div></a>
+      </div>
+      <div class="reveal-right">
+        <div class="form-card">
+          <h3 class="form-title">Send a message </h3>
+          <!-- 
+            ════════════════════════════════════════════════
+            REAL EMAIL SETUP — FORMSPREE
+            1. Go to https://formspree.io and sign up free
+            2. Create a new form → it gives you an endpoint like:
+               https://formspree.io/f/YOUR_FORM_ID
+            3. Replace the action below with YOUR endpoint
+            ════════════════════════════════════════════════
+          -->
+          <form id="contact-form" action="https://formspree.io/f/xdarkejk" method="POST">
+            <div class="form-row">
+              <div class="fg"><label class="flbl">Name *</label><input type="text" name="name" class="finp" placeholder="Your name" required></div>
+              <div class="fg"><label class="flbl">Email *</label><input type="email" name="email" class="finp" placeholder="your@email.com" required></div>
+            </div>
+            <div class="fg"><label class="flbl">Subject</label><input type="text" name="subject" class="finp" placeholder="What's this about?"></div>
+            <div class="fg"><label class="flbl">Message *</label><textarea name="message" class="finp" placeholder="Tell me what you have in mind..." required></textarea></div>
+            <input type="hidden" name="_subject" value="New message from portfolio!">
+            <input type="hidden" name="_replyto" value="">
+            <button type="submit" class="fsubmit" id="fsubmit">Send Message </button>
+            <div class="form-msg" id="form-msg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-logo">Kalpana<span>.</span></div>
+      <p class="footer-tagline">Building the future, one commit at a time!</p>
+      <ul class="footer-nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#mini-projects">Mini</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="others.html">Others</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-socials">
+        <a href="https://github.com/kalpana-chavhan" target="_blank" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/kalpana-chauhan347" target="_blank" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:kalpanachavhan347@gmail.com" class="social-btn" title="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://instagram.com/daaldhokali" target="_blank" class="social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://pinterest.com/Iblamekru" target="_blank" class="social-btn" title="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+      </div>
+      <p class="footer-copy">© 2025 Kalpana Chavhan.</p>
+    </div>
+  </div>
+</footer>
+
+<button id="back-top" aria-label="Back to top">↑</button>
+
+<script src="main.js"></script>
+<script>
+  // Formspree AJAX submission
+  const form = document.getElementById('contact-form');
+  const submitBtn = document.getElementById('fsubmit');
+  const msgDiv = document.getElementById('form-msg');
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+    msgDiv.className = 'form-msg';
+    const data = new FormData(form);
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST', body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        msgDiv.textContent = ' Message sent! I\'ll get back to you within 24 hours ';
+        msgDiv.className = 'form-msg success';
+        form.reset();
+      } else {
+        throw new Error('Server error');
+      }
+    } catch {
+      msgDiv.textContent = ' Something went wrong. Please email me directly at kalpanachavhan347@gmail.com';
+      msgDiv.className = 'form-msg error';
+    }
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Send Message ';
+  });
+</script>
+</body>
+</html>

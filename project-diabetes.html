@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diabetes Predictor by Kalpana Chavhan</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.proj-hero{padding:clamp(5.5rem,10vw,8rem) 0 clamp(3rem,5vw,5rem);position:relative;overflow:hidden;background:var(--bg2)}
+.proj-hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.proj-title-main{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,4rem);line-height:1.08;margin-bottom:.75rem}
+.proj-title-main em{color:var(--accent4);font-style:italic}
+.proj-subtitle-main{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent4);margin-bottom:1rem}
+.proj-tagline{font-size:clamp(.9rem,1.6vw,1.05rem);color:var(--text2);max-width:520px;line-height:1.8;margin-bottom:2rem}
+.proj-hero-emoji{font-size:clamp(5rem,12vw,9rem);user-select:none}
+.two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:start}
+.info-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;box-shadow:var(--shadow)}
+.info-row{display:flex;justify-content:space-between;align-items:flex-start;padding:.7rem 0;border-bottom:1px solid var(--border)}
+.info-row:last-child{border-bottom:none}
+.info-label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
+.info-val{font-size:.85rem;color:var(--text);font-weight:500;text-align:right;max-width:200px}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.2rem;margin-top:2rem}
+.feat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;transition:all .25s}
+.feat-card:hover{border-color:var(--accent4);transform:translateY(-3px);box-shadow:var(--shadow)}
+.feat-icon{font-size:1.5rem;margin-bottom:.55rem}
+.feat-title{font-weight:700;font-size:.9rem;margin-bottom:.35rem;color:var(--text)}
+.feat-desc{font-size:.79rem;color:var(--text2);line-height:1.65}
+.params-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;margin-top:1.5rem}
+.param-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;text-align:center;transition:all .25s}
+.param-card:hover{border-color:var(--accent4);transform:scale(1.03)}
+.param-icon{font-size:1.3rem;margin-bottom:.3rem}
+.param-name{font-weight:700;font-size:.82rem;color:var(--text);margin-bottom:.2rem}
+.param-desc{font-size:.72rem;color:var(--text3)}
+.tech-list{display:flex;flex-direction:column;gap:.75rem;margin-top:1.25rem}
+.tl-row{display:flex;align-items:center;gap:.75rem;padding:.8rem 1rem;background:var(--surface2);border-radius:10px;border:1px solid var(--border)}
+.tl-icon{font-size:1.1rem;flex-shrink:0}
+.tl-name{font-weight:700;font-size:.85rem;color:var(--text);flex:1}
+.tl-role{font-size:.75rem;color:var(--text3)}
+.proj-nav{display:flex;justify-content:space-between;gap:1rem;padding:3rem 0 1rem;border-top:1px solid var(--border)}
+.proj-nav-btn{display:flex;align-items:center;gap:.65rem;padding:.9rem 1.4rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font-size:.85rem;font-weight:600;color:var(--text2);transition:all .25s}
+.proj-nav-btn:hover{border-color:var(--accent4);color:var(--accent4);box-shadow:var(--shadow)}
+.proj-nav-btn.next{margin-left:auto;flex-direction:row-reverse}
+.proj-nav-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);display:block}
+@media(max-width:860px){.proj-hero-inner,.two-col{grid-template-columns:1fr}.proj-hero-emoji{display:none}}
+</style>
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow"></div>
+<nav><div class="nav-inner"><a href="index.html" class="nav-logo">Kalpana<span>.</span></a><ul class="nav-links"><li><a href="index.html#about">About</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#mini-projects">Mini Projects</a></li><li><a href="resume.html">Resume</a></li><li><a href="others.html">Others</a></li><li><a href="index.html#contact">Contact</a></li></ul><div class="nav-right"><button class="theme-btn" id="theme-toggle"><span id="theme-icon">🌙</span><span id="theme-label">Dark</span></button><button class="hamburger" id="hamburger"><span></span><span></span><span></span></button></div></div></nav>
+<div class="mob-nav" id="mob-nav"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="resume.html">Resume</a><a href="others.html">Others</a><a href="index.html#contact">Contact</a></div>
+
+<div class="proj-hero">
+  <div class="blob-wrap"><div class="blob blob-1" style="background:var(--accent4)"></div><div class="blob blob-2"></div></div>
+  <div class="dot-bg"></div>
+  <div class="container">
+    <div class="proj-hero-inner">
+      <div class="reveal">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <a href="index.html#projects">Projects</a> <span>›</span> <span>Diabetes Predictor</span></div>
+        <div class="proj-subtitle-main"> Python · ML · Flask · Healthcare AI</div>
+        <h1 class="proj-title-main"><em>Diabetes</em><br>Predictor</h1>
+        <p class="proj-tagline">A machine learning–powered web application that predicts the likelihood of diabetes from health parameters. Trained on the Pima Indians Diabetes Dataset and built for early, accessible detection.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.85rem">
+          <a href="https://github.com/kalpana-chavhan" target="_blank" class="btn btn-primary" style="background:var(--accent4);color:#fff"> View App</a>
+          <a href="https://github.com/kalpana-chavhan" target="_blank" class="btn btn-outline"> GitHub Repo</a>
+          <a href="index.html#projects" class="btn btn-outline"> All Projects</a>
+        </div>
+      </div>
+      <div class="proj-hero-emoji reveal-right"></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal-left">
+        <p class="section-label">Project Overview</p>
+        <h2 class="section-title">What is the <em>Predictor?</em></h2>
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:1.1rem">This ML web application uses a trained scikit-learn model to predict whether a person is likely to have diabetes based on 8 health input parameters. The model was trained on the Pima Indians Diabetes Dataset, a well-known medical dataset in the ML community.</p>
+        <p style="color:var(--text2);line-height:1.85;margin-bottom:1.1rem">The user enters their health details, the model processes the inputs, and the app returns a prediction of Positive or Negative along with a confidence level. The goal is accessible early detection for people who may not have immediate access to comprehensive medical testing.</p>
+        <p style="color:var(--text2);line-height:1.85">This project was also my deep-dive into the ML pipeline, data preprocessing, feature engineering, model selection, hyperparameter tuning, and Flask deployment.</p>
+      </div>
+      <div class="reveal-right">
+        <div class="info-card">
+          <div class="info-row"><span class="info-label">Type</span><span class="info-val">ML Web Application</span></div>
+          <div class="info-row"><span class="info-label">Dataset</span><span class="info-val">Pima Indians Diabetes Dataset</span></div>
+          <div class="info-row"><span class="info-label">Model</span><span class="info-val">scikit-learn classifier</span></div>
+          <div class="info-row"><span class="info-label">Accuracy</span><span class="info-val" style="color:var(--accent4);font-weight:700">78%+</span></div>
+          <div class="info-row"><span class="info-label">Backend</span><span class="info-val">Flask (Python)</span></div>
+          <div class="info-row"><span class="info-label">Frontend</span><span class="info-val">HTML, CSS, JavaScript</span></div>
+          <div class="info-row"><span class="info-label">Status</span><span class="info-val" style="color:var(--accent4);font-weight:700">✓ Complete</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg2)">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Input Parameters</p>
+      <h2 class="section-title">Health <em>Features</em></h2>
+      <p class="section-sub">The model analyses 8 medical parameters to make its prediction.</p>
+    </div>
+    <div class="params-grid">
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Pregnancies</div><div class="param-desc">Number of times pregnant</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Glucose Level</div><div class="param-desc">Plasma glucose concentration</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Blood Pressure</div><div class="param-desc">Diastolic blood pressure (mm Hg)</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Skin Thickness</div><div class="param-desc">Triceps skin fold thickness (mm)</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Insulin Level</div><div class="param-desc">2-Hour serum insulin (mu U/ml)</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">BMI</div><div class="param-desc">Body mass index (weight/height²)</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Diabetes Pedigree</div><div class="param-desc">Diabetes pedigree function score</div></div>
+      <div class="param-card reveal"><div class="param-icon"></div><div class="param-name">Age</div><div class="param-desc">Age in years</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="two-col">
+      <div class="reveal-left">
+        <p class="section-label">ML Pipeline</p>
+        <h2 class="section-title">How the<br><em>Model Works</em></h2>
+        <div class="feat-grid" style="grid-template-columns:1fr;margin-top:1.5rem">
+          <div class="feat-card"><div class="feat-icon"></div><div class="feat-title">Data Preprocessing</div><div class="feat-desc">Handle missing values, normalize features, split into train/test sets.</div></div>
+          <div class="feat-card"><div class="feat-icon"></div><div class="feat-title">Feature Engineering</div><div class="feat-desc">Scale numerical features, encode categorical data, handle class imbalance.</div></div>
+          <div class="feat-card"><div class="feat-icon"></div><div class="feat-title">Model Training</div><div class="feat-desc">Train scikit-learn classifier, tune hyperparameters for optimal accuracy.</div></div>
+          <div class="feat-card"><div class="feat-icon"></div><div class="feat-title">Evaluation</div><div class="feat-desc">Measure accuracy, precision, recall, F1-score, and confusion matrix.</div></div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <p class="section-label">Tech Stack</p>
+        <h2 class="section-title">Technologies <em>Used</em></h2>
+        <div class="tech-list" style="margin-top:1.5rem">
+          <div class="tl-row"><div class="tl-icon"></div><div class="tl-name">Python 3</div><div class="tl-role">Core language</div></div>
+          <div class="tl-row"><div class="tl-icon"></div><div class="tl-name">scikit-learn</div><div class="tl-role">ML model training & evaluation</div></div>
+          <div class="tl-row"><div class="tl-icon"></div><div class="tl-name">Pandas</div><div class="tl-role">Data manipulation & analysis</div></div>
+          <div class="tl-row"><div class="tl-icon"></div><div class="tl-name">NumPy</div><div class="tl-role">Numerical computations</div></div>
+          <div class="tl-row"><div class="tl-icon"></div><div class="tl-name">Flask</div><div class="tl-role">Backend web framework & API</div></div>
+          <div class="tl-row"><div class="tl-icon"></div><div class="tl-name">HTML / CSS / JS</div><div class="tl-role">Custom frontend UI</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="proj-nav">
+      <a href="project-shortly.html" class="proj-nav-btn">← <div><span class="proj-nav-label">Previous</span>Shortly</div></a>
+      <a href="index.html#projects" class="proj-nav-btn next"><div><span class="proj-nav-label">Back to</span>All Projects</div> →</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container"><div class="footer-inner"><div class="footer-logo">Kalpana<span>.</span></div><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#contact">Contact</a></li></ul><p class="footer-copy">© 2025 Kalpana Chavhan</p></div></div></footer>
+<button id="back-top"></button>
+<script src="main.js"></script>
+</body>
+</html>
