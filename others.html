@@ -6,7 +6,6 @@
 <title>Others : Kalpana Chavhan</title>
 <link rel="stylesheet" href="style.css">
 <style>
-/* HOBBIES */
 .hobby-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;margin-top:2.25rem}
 .hobby-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:all .3s}
 .hobby-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--border2)}
@@ -19,7 +18,6 @@
 .hobby-detail{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border)}
 .hobby-detail-item{display:flex;align-items:flex-start;gap:.6rem;font-size:.8rem;color:var(--text2);margin-bottom:.45rem;line-height:1.5}
 .hobby-detail-item::before{content:'›';color:var(--accent);font-weight:700;flex-shrink:0;margin-top:.05rem}
-/* ACHIEVEMENTS */
 #achievements{background:var(--bg2)}
 .journey-wrap{margin-top:2.25rem;position:relative}
 .journey-line{position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--accent),var(--accent2),var(--accent3));transform:translateX(-50%);border-radius:2px}
@@ -37,19 +35,16 @@
 .ji-title{font-weight:700;font-size:.95rem;color:var(--text);margin-bottom:.3rem}
 .ji-desc{font-size:.8rem;color:var(--text2);line-height:1.65}
 .ji-badge{display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .7rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-radius:50px;font-size:.68rem;font-weight:700;margin-top:.5rem}
-/* CGPA VISUAL */
 .cgpa-strip{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;box-shadow:var(--shadow);margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;text-align:center}
 .cgpa-item{padding:1.25rem;border-radius:var(--radius);background:var(--surface2);position:relative;overflow:hidden}
 .cgpa-item::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
 .cgpa-num{font-family:'Playfair Display',serif;font-size:2.5rem;color:var(--accent);font-weight:700;line-height:1}
 .cgpa-yr{font-size:.78rem;font-weight:700;color:var(--text2);margin:.3rem 0 .1rem}
 .cgpa-note{font-size:.72rem;color:var(--text3)}
-/* QUOTE */
 .quote-wrap{background:linear-gradient(135deg,var(--surface),var(--surface2));border:1px solid var(--border);border-radius:var(--radius-lg);padding:2.5rem;margin-top:2.5rem;text-align:center;position:relative;overflow:hidden}
 .quote-wrap::before{content:'"';position:absolute;top:-20px;left:20px;font-family:'Playfair Display',serif;font-size:10rem;color:var(--accent);opacity:.08;line-height:1}
 .quote-text{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2vw,1.5rem);font-style:italic;color:var(--text);margin-bottom:1rem;position:relative;z-index:1}
 .quote-author{font-size:.8rem;color:var(--text3);font-weight:600}
-/* FUN FACTS */
 #fun-facts{background:var(--bg)}
 .facts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem;margin-top:2rem}
 .fact-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;text-align:center;transition:all .25s}
@@ -57,7 +52,6 @@
 .fact-emoji{font-size:2rem;display:block;margin-bottom:.5rem}
 .fact-text{font-size:.83rem;color:var(--text2);line-height:1.65}
 .fact-highlight{font-weight:700;color:var(--text)}
-/* RESPONSIVE */
 @media(max-width:768px){
   .journey-line{left:24px}
   .ji{grid-template-columns:48px 1fr}
@@ -106,7 +100,6 @@
   </div>
 </div>
 
-<!-- HOBBIES -->
 <section id="hobbies">
   <div class="container">
     <div class="reveal">
@@ -116,7 +109,6 @@
     </div>
     <div class="hobby-grid">
 
-      <!-- SKETCHING -->
       <div class="hobby-card reveal">
         <div class="hobby-accent" style="background:linear-gradient(90deg,#e8927c,#c47fa0)"></div>
         <div class="hobby-body">
@@ -134,7 +126,6 @@
         </div>
       </div>
 
-      <!-- MUSIC -->
       <div class="hobby-card reveal">
         <div class="hobby-accent" style="background:linear-gradient(90deg,#8ba7d4,#7ec8a0)"></div>
         <div class="hobby-body">
@@ -152,7 +143,6 @@
         </div>
       </div>
 
-      <!-- HORROR / PARANORMAL -->
       <div class="hobby-card reveal">
         <div class="hobby-accent" style="background:linear-gradient(90deg,#6b5b9e,#3d3060)"></div>
         <div class="hobby-body">
@@ -174,7 +164,6 @@
         </div>
       </div>
 
-      <!-- READING / LEARNING -->
       <div class="hobby-card reveal">
         <div class="hobby-accent" style="background:linear-gradient(90deg,#7ec8a0,#8ba7d4)"></div>
         <div class="hobby-body">
@@ -196,7 +185,6 @@
   </div>
 </section>
 
-<!-- ACHIEVEMENTS / JOURNEY -->
 <section id="achievements">
   <div class="container">
     <div class="reveal">
@@ -210,21 +198,20 @@
       <div class="cgpa-item">
         <div class="cgpa-num">9.0</div>
         <div class="cgpa-yr">First Year CGPA</div>
-        <div class="cgpa-note">🥇 Ranked #1 in class</div>
+        <div class="cgpa-note">Ranked #1 in class</div>
       </div>
       <div class="cgpa-item">
         <div class="cgpa-num">8.5+</div>
         <div class="cgpa-yr">Second Year CGPA</div>
-        <div class="cgpa-note">🥇 Still class topper</div>
+        <div class="cgpa-note"> Still class topper</div>
       </div>
       <div class="cgpa-item">
-        <div class="cgpa-num">🔥</div>
+        <div class="cgpa-num"></div>
         <div class="cgpa-yr">Third Year — Ongoing</div>
-        <div class="cgpa-note">💪 Streak continues</div>
+        <div class="cgpa-note"> Streak continues</div>
       </div>
     </div> -->
 
-    <!-- TIMELINE -->
     <div class="journey-wrap" style="margin-top:3rem">
       <div class="journey-line"></div>
       <div class="journey-items">
@@ -247,7 +234,7 @@
             <div class="ji-card">
               <div class="ji-year">2024 — Year 2, Semester 3 & 4</div>
               <div class="ji-title">Second Year — 8.5+ CGPA · Still #1</div>
-              <div class="ji-desc">Leveled up massively — built Roamio (full MERN stack), Shortly (URL shortener), and the Diabetes Prediction app. Explored Next.js, TypeScript, and started seriously learning ML while maintaining academic excellence.</div>
+              <div class="ji-desc">Leveled up massively, built Roamio (full MERN stack), Shortly (URL shortener), and the Diabetes Prediction app. Explored Next.js, TypeScript, and started seriously learning ML while maintaining academic excellence.</div>
               <div class="ji-badge"> 1st in Class</div>
             </div>
           </div>
@@ -284,7 +271,6 @@
       </div>
     </div>
 
-    <!-- QUOTE -->
     <div class="quote-wrap reveal">
       <p class="quote-text">"I never study to be first. I study because I'm genuinely obsessed with understanding things. The rank is just a side effect of the curiosity."</p>
       <div class="quote-author">— Kalpana Chavhan</div>
@@ -292,7 +278,6 @@
   </div>
 </section>
 
-<!-- FUN FACTS -->
 <section id="fun-facts">
   <div class="container">
     <div class="reveal">

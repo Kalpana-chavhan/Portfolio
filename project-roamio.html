@@ -14,26 +14,22 @@
 .proj-tagline{font-size:clamp(.9rem,1.6vw,1.05rem);color:var(--text2);max-width:520px;line-height:1.8;margin-bottom:2rem}
 .proj-hero-cta{display:flex;flex-wrap:wrap;gap:.85rem}
 .proj-hero-emoji{font-size:clamp(5rem,12vw,9rem);opacity:.9;user-select:none;filter:drop-shadow(0 8px 24px rgba(0,0,0,.1))}
-/* OVERVIEW */
 .two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:start}
 .info-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;box-shadow:var(--shadow)}
 .info-row{display:flex;justify-content:space-between;align-items:flex-start;padding:.7rem 0;border-bottom:1px solid var(--border)}
 .info-row:last-child{border-bottom:none}
 .info-label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3)}
 .info-val{font-size:.85rem;color:var(--text);font-weight:500;text-align:right;max-width:180px}
-/* TECH TABLE */
 .tech-table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.83rem}
 .tech-table th{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);padding:.6rem .8rem;text-align:left;border-bottom:2px solid var(--border2)}
 .tech-table td{padding:.65rem .8rem;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:top}
 .tech-table td:first-child{color:var(--accent);font-weight:600;white-space:nowrap}
-/* FEATURES */
 .features-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;margin-top:2rem}
 .feat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;transition:all .25s}
 .feat-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow)}
 .feat-icon{font-size:1.5rem;margin-bottom:.6rem}
 .feat-title{font-weight:700;font-size:.9rem;margin-bottom:.4rem;color:var(--text)}
 .feat-desc{font-size:.8rem;color:var(--text2);line-height:1.65}
-/* API */
 .api-table{width:100%;border-collapse:collapse;font-size:.82rem;margin-top:1rem;overflow:hidden;border-radius:var(--radius);border:1px solid var(--border)}
 .api-table th{background:var(--surface2);padding:.7rem .9rem;text-align:left;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);border-bottom:1px solid var(--border2)}
 .api-table td{padding:.65rem .9rem;border-bottom:1px solid var(--border);color:var(--text2);vertical-align:middle}
@@ -44,7 +40,6 @@
 .m-put{background:rgba(232,200,100,.15);color:#9a7820}
 .m-delete{background:rgba(232,100,100,.15);color:#c04040}
 .endpoint{font-family:'Fira Code',monospace;font-size:.77rem;color:var(--accent)}
-/* SETUP */
 .setup-steps{counter-reset:step;display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem}
 .step{display:grid;grid-template-columns:40px 1fr;gap:1rem;align-items:start}
 .step-num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;flex-shrink:0}
@@ -53,7 +48,6 @@
 .step-desc{font-size:.82rem;color:var(--text2);line-height:1.65}
 code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2);padding:.15rem .45rem;border-radius:5px;color:var(--accent);border:1px solid var(--border)}
 .code-block{background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;font-family:'Fira Code',monospace;font-size:.78rem;color:var(--text2);line-height:1.8;margin:.6rem 0;overflow-x:auto;white-space:pre}
-/* NAV NEXT/PREV */
 .proj-nav{display:flex;justify-content:space-between;gap:1rem;padding:3rem 0 1rem;border-top:1px solid var(--border)}
 .proj-nav-btn{display:flex;align-items:center;gap:.65rem;padding:.9rem 1.4rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);font-size:.85rem;font-weight:600;color:var(--text2);transition:all .25s;max-width:240px}
 .proj-nav-btn:hover{border-color:var(--accent);color:var(--accent);box-shadow:var(--shadow)}
@@ -85,7 +79,6 @@ code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2
   <a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#mini-projects">Mini Projects</a><a href="resume.html">Resume</a><a href="others.html">Others</a><a href="index.html#contact">Contact</a>
 </div>
 
-<!-- HERO -->
 <div class="proj-hero">
   <div class="blob-wrap"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
   <div class="dot-bg"></div>
@@ -107,7 +100,6 @@ code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2
   </div>
 </div>
 
-<!-- OVERVIEW -->
 <section>
   <div class="container">
     <div class="two-col">
@@ -145,7 +137,6 @@ code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2
   </div>
 </section>
 
-<!-- FEATURES -->
 <section style="background:var(--bg2)">
   <div class="container">
     <div class="reveal">
@@ -166,7 +157,6 @@ code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2
   </div>
 </section>
 
-<!-- API REFERENCE -->
 <section>
   <div class="container">
     <div class="reveal">
@@ -217,7 +207,6 @@ code{font-family:'Fira Code',monospace;font-size:.8rem;background:var(--surface2
   </div>
 </section>
 
-<!-- SETUP -->
 <section style="background:var(--bg2)">
   <div class="container">
     <div class="reveal">
@@ -239,7 +228,6 @@ FRONTEND_URL=http://localhost:3000</div></div></div></div>
   </div>
 </section>
 
-<!-- NAV -->
 <section>
   <div class="container">
     <div class="proj-nav">
